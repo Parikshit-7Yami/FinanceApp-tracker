@@ -1,0 +1,217 @@
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #f1f1f1;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.dashboard-container {
+  width: 85%;
+  max-width: 1200px;
+  margin-top: 40px;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  animation: fadeIn 1.2s ease;
+}
+
+
+h1,
+h2 {
+  text-align: center;
+  color: #ffffff;
+  letter-spacing: 1.5px;
+  text-shadow: 0 3px 10px rgba(0, 0, 0, 0.5);
+}
+
+
+.form-container {
+  margin-top: 30px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: inset 0 0 10px rgba(255, 255, 255, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-container:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+
+label {
+  font-weight: 600;
+  color: #dcdcdc;
+  display: block;
+  margin-bottom: 6px;
+}
+
+
+.input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.3s ease-in-out;
+}
+
+.input:focus {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: #1abc9c;
+  box-shadow: 0 0 10px rgba(26, 188, 156, 0.5);
+}
+
+
+.button {
+  background: linear-gradient(135deg, #1abc9c, #16a085);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.button:hover {
+  background: linear-gradient(135deg, #20e3b2, #00b894);
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(32, 227, 178, 0.4);
+}
+
+.button-delete {
+  background: linear-gradient(135deg, #e74c3c, #c0392b);
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.button-delete:hover {
+  background: linear-gradient(135deg, #ff6b6b, #ee5253);
+  transform: scale(1.05);
+}
+
+
+.table-container {
+  margin-top: 40px;
+  overflow-x: auto;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.table th {
+  background: rgba(26, 188, 156, 0.8);
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  padding: 15px;
+}
+
+.table td {
+  color: #e0e0e0;
+  padding: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.table tr:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transition: background 0.3s ease;
+}
+
+.table tbody tr:nth-child(odd) {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+/* === SELECT DROPDOWN FIX === */
+.input,
+select.input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  font-size: 15px;
+  outline: none;
+  appearance: none;
+  transition: all 0.3s ease-in-out;
+}
+
+.input:focus,
+select.input:focus {
+  background: rgba(255, 255, 255, 0.25);
+  border-color: #1abc9c;
+  box-shadow: 0 0 10px rgba(26, 188, 156, 0.6);
+}
+
+
+select.input option {
+  background: #1f2c33; 
+  color: #ffffff;
+  font-weight: 500;
+  padding: 10px;
+}
+
+
+select.input::-webkit-dropdown {
+  background: #1f2c33;
+  color: #ffffff;
+}
+
+
+select.input option:hover {
+  background: #16a085;
+  color: #fff;
+}
