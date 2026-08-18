@@ -7,7 +7,7 @@ import { FinancialRecordsProvider } from './contexts/financial-records-context';
 function App() {
   return (
     <>
-      <BrowserRouter>
+      <BrowserRouter basename="/FinanceApp-tracker">
         <div className="app-container">
           <Routes>
             <Route path="/" element={
